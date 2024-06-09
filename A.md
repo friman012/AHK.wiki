@@ -1,1 +1,1 @@
-![A](https://github.com/friman012/AHK/assets/172202623/19f1b078-726d-42b5-87f6-e8fb6ab8ec09)
+![2](https://github.com/friman012/AHK/assets/172202623/9c1d7691-1257-41a2-87ab-5840645a49af)
