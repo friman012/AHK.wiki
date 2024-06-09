@@ -1,1 +1,1 @@
-![A](https://github.com/friman012/AHK/assets/A.1.png)
+![A](https://github.com/friman012/AHK/assets/172202623/19f1b078-726d-42b5-87f6-e8fb6ab8ec09)
