@@ -1,0 +1,1 @@
+![W](https://github.com/friman012/AHK/assets/172202623/a7849801-10be-40b7-8649-b3ad51c7f5ae)
