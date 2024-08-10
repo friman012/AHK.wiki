@@ -1,0 +1,1 @@
+![2024-08-10_20-06-50](https://github.com/user-attachments/assets/59444c00-ee09-4acb-8b62-2a86198cb267)
